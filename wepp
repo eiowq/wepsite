@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أحمد طارق | صفحتي الشخصية</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      margin: 0;
+      background: linear-gradient(180deg, #007bff, #00c6ff);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+      padding: 40px 30px;
+      border-radius: 25px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+      width: 90%;
+      max-width: 400px;
+      animation: floatUp 1.2s ease forwards;
+    }
+
+    @keyframes floatUp {
+      from { opacity: 0; transform: translateY(60px) scale(0.95); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    img {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      margin-bottom: 20px;
+      animation: pulse 3s ease-in-out infinite;
+      transition: transform 0.3s ease;
+    }
+
+    img:hover { transform: scale(1.1); }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0.5); }
+      50% { box-shadow: 0 0 30px 10px rgba(255,255,255,0.3); }
+    }
+
+    h1 {
+      font-size: 28px;
+      margin: 10px 0;
+      color: #fff;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 18px;
+      opacity: 0.9;
+      margin: 6px 0;
+    }
+
+    .links {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #fff;
+      border: 2px solid rgba(255,255,255,0.6);
+      padding: 12px 0;
+      border-radius: 12px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.3s ease;
+      background: rgba(255,255,255,0.08);
+    }
+
+    a:hover {
+      background: #fff;
+      color: #007bff;
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 4px 20px rgba(255,255,255,0.3);
+    }
+
+    .wave {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 200%;
+      height: 140px;
+      background: url('https://i.imgur.com/ZA9jC3j.png');
+      background-size: cover;
+      animation: wave 9s linear infinite;
+      opacity: 0.6;
+      z-index: 1;
+    }
+
+    @keyframes wave {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 500px) {
+      .card {
+        padding: 30px 20px;
+      }
+      h1 { font-size: 24px; }
+      p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section>
+    <div class="card">
+      <img src="C:\Users\CM\Desktop\New folder\WhatsApp Image 2025-10-05 at 22.36.56_97c62bce.jpg" alt="أحمد طارق" />
+      <h1>أحمد طارق أحمد محمد</h1>
+      <p>العمر: 20 سنة</p>
+      <p>طالب في كلية الذكاء الاصطناعي - الفرقة الثالثة</p>
+
+      <div class="links">
+        <a href="https://www.linkedin.com/in/ahmed-tarek-3904a6366" target="_blank">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://www.facebook.com/share/1JyxqGQYRA/?mibextid=wwXIfr" target="_blank">
+          <i class="fab fa-facebook"></i> Facebook
+        </a>
+      </div>
+    </div>
+    <div class="wave"></div>
+  </section>
+
+  <footer>© 2025 أحمد طارق | جميع الحقوق محفوظة</footer>
+
+  <script>
+    // تأثير دخول ناعم عند تحميل الصفحة
+    window.addEventListener("load", () => {
+      document.querySelector(".card").style.opacity = "0";
+      setTimeout(() => {
+        document.querySelector(".card").style.transition = "opacity 1s ease";
+        document.querySelector(".card").style.opacity = "1";
+      }, 300);
+    });
+  </script>
+</body>
+</html>
+  <div class="wave"></div>
+
+  <script>
+    // حركة بسيطة عند تحميل الصفحة
+    document.addEventListener("DOMContentLoaded", () => {
+      document.body.style.opacity = "0";
+      setTimeout(() => {
+        document.body.style.transition = "opacity 1.2s ease";
+        document.body.style.opacity = "1";
+      }, 100);
+    });
+  </script>
+</body>
+</html>
